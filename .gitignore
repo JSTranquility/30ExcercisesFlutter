@@ -43,3 +43,11 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Documentación de diseño (archivos de explicación del rediseño)
+README_REDISEÑO.md
+REDISEÑO_COMPLETO.md
+EJEMPLOS_REDISEÑO.md
+MANTENIMIENTO.md
+TRANSFORMACIÓN_VISUAL.md
+INVENTARIO.md
